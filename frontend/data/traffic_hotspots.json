@@ -1,0 +1,8 @@
+﻿[
+  {"location_name": "Highway Entry", "avg_vehicles": 3200},
+  {"location_name": "Bridge Crossing", "avg_vehicles": 2750},
+  {"location_name": "Business District", "avg_vehicles": 2100},
+  {"location_name": "Airport Road", "avg_vehicles": 1850},
+  {"location_name": "Shopping Complex", "avg_vehicles": 1650},
+  {"location_name": "Downtown", "avg_vehicles": 1250}
+]

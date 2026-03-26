@@ -1,0 +1,12 @@
+﻿[
+  {
+    "city_avg_aqi": 142,
+    "environmental_grade": "C - Moderate",
+    "green_initiatives_count": 10,
+    "total_vehicles_today": 15490,
+    "city_avg_pm25": 52.3,
+    "city_avg_noise": 75,
+    "monitored_zones": 12,
+    "active_traffic_zones": 12
+  }
+]

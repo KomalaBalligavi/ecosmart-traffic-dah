@@ -1,0 +1,11 @@
+location_id,location_name,latitude,longitude,vehicle_count,avg_speed,time_stamp,day_type,weather_condition
+T001,Downtown,40.7128,-74.0060,1250,25,2024-01-15 08:00:00,weekday,clear
+T002,Business District,40.7580,-73.9855,2100,15,2024-01-15 08:15:00,weekday,rainy
+T003,Residential Area,40.7831,-73.9712,450,35,2024-01-15 08:30:00,weekday,clear
+T004,Industrial Zone,40.7061,-74.0087,890,30,2024-01-15 09:00:00,weekday,foggy
+T005,Shopping Complex,40.7517,-73.9753,1650,10,2024-01-15 09:15:00,weekday,clear
+T006,Highway Entry,40.7947,-73.9545,3200,45,2024-01-15 08:45:00,weekday,cloudy
+T007,School Zone,40.7349,-73.9905,380,12,2024-01-15 08:05:00,weekday,clear
+T008,Park Area,40.7829,-73.9654,220,25,2024-01-15 10:00:00,weekend,clear
+T009,Airport Road,40.6895,-74.1745,1850,40,2024-01-15 07:30:00,weekday,rainy
+T010,Bridge Crossing,40.7074,-74.0113,2750,20,2024-01-15 08:30:00,weekday,foggy

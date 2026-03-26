@@ -1,0 +1,11 @@
+initiative_id,location_id,initiative_type,start_date,status,impact_score,tree_cover,ev_stations,bike_lanes
+I001,T001,EV Charging Station,2023-06-01,active,78,15,8,2.5
+I002,T002,Tree Plantation,2023-03-15,active,92,45,2,1.8
+I003,T003,Bike Lane,2023-09-10,completed,85,22,0,5.2
+I004,T004,Green Roof,2023-11-01,planning,65,5,0,0.5
+I005,T005,Low Emission Zone,2023-08-20,active,88,18,12,3.1
+I006,T006,Solar Panels,2023-04-01,active,95,8,4,0
+I007,T007,School Green Zone,2023-10-15,active,82,30,2,2.2
+I008,T008,Park Expansion,2023-02-01,completed,96,65,0,4.5
+I009,T009,Clean Fuel Buses,2023-07-01,active,90,10,25,0
+I010,T010,Traffic Calming,2023-05-15,active,75,12,6,3.8

@@ -1,0 +1,5 @@
+﻿[
+  {"location_id": "Highway Entry", "correlation_coefficient": 0.85},
+  {"location_id": "Business District", "correlation_coefficient": 0.92},
+  {"location_id": "Bridge Crossing", "correlation_coefficient": 0.88}
+]

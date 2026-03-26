@@ -1,0 +1,8 @@
+﻿[
+  {"location_name": "Industrial Zone", "avg_aqi": 192, "health_risk": "Hazardous", "avg_pm25": 72.5, "avg_noise": 78},
+  {"location_name": "Bridge Crossing", "avg_aqi": 182, "health_risk": "Hazardous", "avg_pm25": 68.9, "avg_noise": 92},
+  {"location_name": "Business District", "avg_aqi": 178, "health_risk": "Unhealthy", "avg_pm25": 65.8, "avg_noise": 82},
+  {"location_name": "Shopping Complex", "avg_aqi": 168, "health_risk": "Unhealthy", "avg_pm25": 58.9, "avg_noise": 85},
+  {"location_name": "Highway Entry", "avg_aqi": 145, "health_risk": "Moderate", "avg_pm25": 48.3, "avg_noise": 88},
+  {"location_name": "Downtown", "avg_aqi": 156, "health_risk": "Unhealthy", "avg_pm25": 55.2, "avg_noise": 75}
+]

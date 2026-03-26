@@ -1,0 +1,10 @@
+﻿[
+  {"location_name": "Downtown", "initiative_type": "Tree Plantation", "status": "Active", "planned_impact": 92, "effectiveness": "High", "tree_coverage": 45, "ev_station_count": 8},
+  {"location_name": "Park Area", "initiative_type": "Park Expansion", "status": "Completed", "planned_impact": 96, "effectiveness": "Excellent", "tree_coverage": 65, "ev_station_count": 0},
+  {"location_name": "Business District", "initiative_type": "Solar Panels", "status": "Active", "planned_impact": 95, "effectiveness": "High", "tree_coverage": 8, "ev_station_count": 4},
+  {"location_name": "Shopping Complex", "initiative_type": "EV Charging Station", "status": "Active", "planned_impact": 78, "effectiveness": "Medium", "tree_coverage": 15, "ev_station_count": 12},
+  {"location_name": "Residential Area", "initiative_type": "Bike Lane", "status": "Completed", "planned_impact": 85, "effectiveness": "High", "tree_coverage": 22, "ev_station_count": 0},
+  {"location_name": "Industrial Zone", "initiative_type": "Green Roof", "status": "Planning", "planned_impact": 65, "effectiveness": "Needs Improvement", "tree_coverage": 5, "ev_station_count": 0},
+  {"location_name": "Highway Entry", "initiative_type": "Clean Fuel Buses", "status": "Active", "planned_impact": 90, "effectiveness": "High", "tree_coverage": 10, "ev_station_count": 25},
+  {"location_name": "Bridge Crossing", "initiative_type": "Traffic Calming", "status": "Active", "planned_impact": 75, "effectiveness": "Medium", "tree_coverage": 12, "ev_station_count": 6}
+]

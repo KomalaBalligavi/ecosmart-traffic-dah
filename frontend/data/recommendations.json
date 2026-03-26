@@ -1,0 +1,6 @@
+﻿[
+  {"location_name": "Business District", "recommendation": "🚦 Implement traffic calming & signal optimization", "priority": "Critical"},
+  {"location_name": "Bridge Crossing", "recommendation": "🌿 Add green barriers & tree plantation", "priority": "High"},
+  {"location_name": "Industrial Zone", "recommendation": "⚡ Install EV charging stations", "priority": "High"},
+  {"location_name": "Highway Entry", "recommendation": "🚗 Implement carpool lanes", "priority": "Medium"}
+]

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoSmart Traffic - Environmental Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Header with Environmental Score -->
+        <header class="dashboard-header">
+            <div class="logo">
+                <h1>🌍 EcoSmart Traffic</h1>
+                <span class="tagline">Intelligent Traffic & Environmental Analytics</span>
+            </div>
+            <div class="environmental-score" id="envScore">
+                <div class="score-circle">--</div>
+                <div class="score-label">Environmental<br>Grade</div>
+            </div>
+            <div class="live-indicator">
+                <span class="pulse"></span>
+                <span>LIVE</span>
+                <span id="currentTime"></span>
+            </div>
+        </header>
+
+        <!-- KPI Cards -->
+        <div class="kpi-grid">
+            <div class="kpi-card traffic">
+                <div class="kpi-icon">🚦</div>
+                <div class="kpi-content">
+                    <h3>Active Traffic Zones</h3>
+                    <p id="activeZones">0</p>
+                </div>
+            </div>
+            <div class="kpi-card pollution">
+                <div class="kpi-icon">🌫️</div>
+                <div class="kpi-content">
+                    <h3>City AQI</h3>
+                    <p id="cityAQI">0</p>
+                    <span class="kpi-badge" id="aqiLabel">Loading</span>
+                </div>
+            </div>
+            <div class="kpi-card green">
+                <div class="kpi-icon">🌿</div>
+                <div class="kpi-content">
+                    <h3>Green Initiatives</h3>
+                    <p id="greenCount">0</p>
+                </div>
+            </div>
+            <div class="kpi-card carbon">
+                <div class="kpi-icon">⬇️</div>
+                <div class="kpi-content">
+                    <h3>CO2 Saved Today</h3>
+                    <p id="co2Saved">0T</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Map Section -->
+        <div class="map-section">
+            <div class="map-header">
+                <h2>🗺️ Live Environmental Traffic Map</h2>
+                <div class="map-legend">
+                    <span><span class="dot critical"></span> Critical</span>
+                    <span><span class="dot high"></span> High</span>
+                    <span><span class="dot moderate"></span> Moderate</span>
+                    <span><span class="dot good"></span> Good</span>
+                </div>
+            </div>
+            <div id="map"></div>
+        </div>
+
+        <!-- Analytics Grid -->
+        <div class="analytics-grid">
+            <div class="chart-card">
+                <h2>🚦 Top Traffic Congestion Zones</h2>
+                <div class="chart-container">
+                    <canvas id="trafficChart"></canvas>
+                </div>
+            </div>
+            <div class="chart-card">
+                <h2>🌫️ Pollution Hotspots</h2>
+                <div class="chart-container">
+                    <canvas id="pollutionChart"></canvas>
+                </div>
+            </div>
+            <div class="chart-card">
+                <h2>📊 Traffic vs Pollution Correlation</h2>
+                <div class="chart-container">
+                    <canvas id="correlationChart"></canvas>
+                </div>
+            </div>
+            <div class="chart-card">
+                <h2>🌿 Green Initiative Effectiveness</h2>
+                <div class="chart-container">
+                    <canvas id="greenImpactChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Real-time Recommendations -->
+        <div class="recommendations-section">
+            <h2>💡 Smart Recommendations</h2>
+            <div class="recommendations-grid" id="recommendations">
+                <!-- Dynamic content loaded via JS -->
+            </div>
+        </div>
+
+        <!-- Hourly Patterns -->
+        <div class="patterns-section">
+            <h2>⏰ Hourly Traffic & Pollution Patterns</h2>
+            <div class="chart-container large">
+                <canvas id="hourlyPatternChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Green Initiatives Table -->
+        <div class="table-section">
+            <h2>🌱 Active Green Initiatives</h2>
+            <div class="table-container">
+                <table id="greenTable">
+                    <thead>
+                        <tr>
+                            <th>Location</th>
+                            <th>Initiative</th>
+                            <th>Status</th>
+                            <th>Impact Score</th>
+                            <th>Tree Cover</th>
+                            <th>EV Stations</th>
+                            <th>Effectiveness</th>
+                        </tr>
+                    </thead>
+                    <tbody id="greenTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

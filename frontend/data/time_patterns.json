@@ -1,0 +1,14 @@
+﻿[
+  {"hour": "7 AM", "avg_traffic": 1850, "avg_aqi": 155, "avg_speed": 40},
+  {"hour": "8 AM", "avg_traffic": 2100, "avg_aqi": 165, "avg_speed": 25},
+  {"hour": "9 AM", "avg_traffic": 1950, "avg_aqi": 172, "avg_speed": 18},
+  {"hour": "10 AM", "avg_traffic": 1250, "avg_aqi": 145, "avg_speed": 28},
+  {"hour": "11 AM", "avg_traffic": 980, "avg_aqi": 132, "avg_speed": 32},
+  {"hour": "12 PM", "avg_traffic": 850, "avg_aqi": 128, "avg_speed": 35},
+  {"hour": "1 PM", "avg_traffic": 780, "avg_aqi": 125, "avg_speed": 38},
+  {"hour": "2 PM", "avg_traffic": 820, "avg_aqi": 127, "avg_speed": 36},
+  {"hour": "3 PM", "avg_traffic": 950, "avg_aqi": 130, "avg_speed": 33},
+  {"hour": "4 PM", "avg_traffic": 1200, "avg_aqi": 138, "avg_speed": 28},
+  {"hour": "5 PM", "avg_traffic": 1800, "avg_aqi": 152, "avg_speed": 22},
+  {"hour": "6 PM", "avg_traffic": 1650, "avg_aqi": 148, "avg_speed": 24}
+]
